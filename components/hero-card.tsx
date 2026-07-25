@@ -7,7 +7,7 @@ export function HeroCard() {
       {/* Foto principal */}
       <div className="relative aspect-square w-full overflow-hidden rounded-3xl border border-white/5 bg-card">
         <Image
-          src="/cass.png"
+          src="/leleo.png"
           alt="LELEO"
           fill
           priority

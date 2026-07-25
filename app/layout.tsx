@@ -15,9 +15,9 @@ const anton = Anton({
 })
 
 export const metadata: Metadata = {
-  title: 'CASS | Links Oficiais',
+  title: 'LELEO | Links Oficiais',
   description:
-    'Links oficiais do CASS. Cadastre-se nas melhores plataformas. Jogue com responsabilidade.',
+    'Links oficiais do LELEO. Cadastre-se nas melhores plataformas. Jogue com responsabilidade.',
   generator: 'v0.app',
 }
 

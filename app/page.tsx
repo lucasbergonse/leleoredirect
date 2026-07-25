@@ -27,7 +27,7 @@ export default function Page() {
             +18 | Jogue com responsabilidade. O jogo pode causar dependência.
           </p>
           <p className="mt-2 text-xs font-semibold text-gold">
-            {'\u00A9'} {new Date().getFullYear()} CASS
+            {'\u00A9'} {new Date().getFullYear()} LELEO
           </p>
         </footer>
       </div>

@@ -8,7 +8,7 @@ export function HeroCard() {
       <div className="relative aspect-square w-full overflow-hidden rounded-3xl border border-white/5 bg-card">
         <Image
           src="/cass.png"
-          alt="CASS"
+          alt="LELEO"
           fill
           priority
           sizes="(max-width: 640px) 100vw, 480px"
@@ -19,7 +19,7 @@ export function HeroCard() {
       {/* Faixa dourada sobreposta */}
       <div className="absolute inset-x-4 -bottom-6 flex items-center gap-3 rounded-3xl bg-gradient-to-b from-gold to-gold-dark px-5 py-4 shadow-[0_10px_30px_-8px_rgba(0,0,0,0.7)] sm:inset-x-8">
         <span className="font-display text-4xl italic leading-none tracking-tight text-primary-foreground sm:text-5xl">
-          CASS
+          LELEO
         </span>
         <span className="h-10 w-px shrink-0 bg-primary-foreground/40" aria-hidden="true" />
         <div className="flex-1 text-primary-foreground">

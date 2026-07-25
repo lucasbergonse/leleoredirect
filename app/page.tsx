@@ -1,13 +1,8 @@
-import { Send, MessageCircle, Gamepad2, Tv, Play, Dices, Trophy, Target } from 'lucide-react'
+import { Trophy, Dices, Target } from 'lucide-react'
 import { HeroCard } from '@/components/hero-card'
 import { LinkButton } from '@/components/link-button'
 
 const links = [
-  { label: 'GRUPO DE TELEGRAM', href: 'https://t.me/+Z9mvEjvlGfAwMDQx', icon: <Send className="size-5" strokeWidth={2.5} /> },
-  { label: 'GRUPO DE WHATSAPP', href: 'https://whatsapp.com/channel/0029Vb6b1Mh002T5115pjX2W', icon: <MessageCircle className="size-5" strokeWidth={2.5} /> },
-  { label: 'DISCORD', href: 'https://discord.gg/kEebJu7S5M', icon: <Gamepad2 className="size-5" strokeWidth={2.5} /> },
-  { label: 'TWITCH', href: 'https://twitch.tv', icon: <Tv className="size-5" strokeWidth={2.5} /> },
-  { label: 'YOUTUBE', href: 'https://youtube.com/@leleofn', icon: <Play className="size-5" strokeWidth={2.5} /> },
   { label: 'BETGORILLAS! CLIQUE AQUI E CADASTRE-SE!', href: 'https://betgorillas.kr3w.gg/leleoz', icon: <Trophy className="size-5" strokeWidth={2.5} /> },
   { label: 'BETBUFFALOS! CLIQUE AQUI E CADASTRE-SE!', href: 'https://betbuffalos.kr3w.gg/leleoz', icon: <Dices className="size-5" strokeWidth={2.5} /> },
   { label: 'PINBET! CLIQUE AQUI E CADASTRE-SE!', href: 'https://pinbet.kr3w.gg/leleoz', icon: <Target className="size-5" strokeWidth={2.5} /> },
@@ -15,24 +10,32 @@ const links = [
 
 export default function Page() {
   return (
-    <main className="flex min-h-svh flex-col items-center bg-background px-4 py-8">
-      <div className="flex w-full max-w-md flex-col">
-        <HeroCard />
+    <main className="flex min-h-svh flex-col items-center justify-center bg-background px-4 py-10">
+      <div className="grid w-full max-w-5xl grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-14">
+        {/* Coluna esquerda: botões */}
+        <section className="order-2 flex flex-col md:order-1" aria-label="Links de cadastro">
+          <h1 className="font-display text-4xl italic tracking-tight text-foreground sm:text-5xl">
+            LELEO
+          </h1>
+          <p className="mt-2 text-sm text-muted-foreground text-balance">
+            Cadastre-se nas melhores plataformas e jogue com responsabilidade.
+          </p>
 
-        <nav className="mt-16 flex flex-col gap-4" aria-label="Links de cadastro">
-          {links.map((link) => (
-            <LinkButton key={link.label} href={link.href} label={link.label} icon={link.icon} />
-          ))}
-        </nav>
+          <nav className="mt-8 flex flex-col gap-4">
+            {links.map((link) => (
+              <LinkButton key={link.label} href={link.href} label={link.label} icon={link.icon} />
+            ))}
+          </nav>
 
-        <footer className="mt-10 pb-6 text-center">
-          <p className="text-xs text-muted-foreground text-balance">
+          <p className="mt-8 text-xs text-muted-foreground text-balance">
             +18 | Jogue com responsabilidade. O jogo pode causar dependência.
           </p>
-          <p className="mt-2 text-xs font-semibold text-gold">
-            {'\u00A9'} {new Date().getFullYear()} LELEO
-          </p>
-        </footer>
+        </section>
+
+        {/* Coluna direita: foto */}
+        <div className="order-1 md:order-2">
+          <HeroCard />
+        </div>
       </div>
     </main>
   )

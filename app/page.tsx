@@ -1,13 +1,16 @@
-import { Ticket, Dice5, Trophy, Gem, Zap } from 'lucide-react'
+import { Send, MessageCircle, Gamepad2, Tv, Play, Dices, Trophy, Target } from 'lucide-react'
 import { HeroCard } from '@/components/hero-card'
 import { LinkButton } from '@/components/link-button'
 
 const links = [
-  { label: 'LOTTU! CLIQUE AQUI E CADASTRE-SE!', href: 'https://lottu.com', icon: <Ticket className="size-5" strokeWidth={2.5} /> },
-  { label: 'BINGOPLUS! CLIQUE AQUI E CADASTRE-SE!', href: 'https://bingoplus.com', icon: <Dice5 className="size-5" strokeWidth={2.5} /> },
-  { label: 'BATEUBET! CLIQUE AQUI E CADASTRE-SE!', href: 'https://bateubet.com', icon: <Trophy className="size-5" strokeWidth={2.5} /> },
-  { label: 'MEGABET! CLIQUE AQUI E CADASTRE-SE!', href: 'https://megabet.com', icon: <Gem className="size-5" strokeWidth={2.5} /> },
-  { label: 'FLASHBET! CLIQUE AQUI E CADASTRE-SE!', href: 'https://flashbet.com', icon: <Zap className="size-5" strokeWidth={2.5} /> },
+  { label: 'GRUPO DE TELEGRAM', href: 'https://t.me/+Z9mvEjvlGfAwMDQx', icon: <Send className="size-5" strokeWidth={2.5} /> },
+  { label: 'GRUPO DE WHATSAPP', href: 'https://whatsapp.com/channel/0029Vb6b1Mh002T5115pjX2W', icon: <MessageCircle className="size-5" strokeWidth={2.5} /> },
+  { label: 'DISCORD', href: 'https://discord.gg/kEebJu7S5M', icon: <Gamepad2 className="size-5" strokeWidth={2.5} /> },
+  { label: 'TWITCH', href: 'https://twitch.tv', icon: <Tv className="size-5" strokeWidth={2.5} /> },
+  { label: 'YOUTUBE', href: 'https://youtube.com/@leleofn', icon: <Play className="size-5" strokeWidth={2.5} /> },
+  { label: 'BETGORILLAS! CLIQUE AQUI E CADASTRE-SE!', href: 'https://betgorillas.kr3w.gg/leleoz', icon: <Trophy className="size-5" strokeWidth={2.5} /> },
+  { label: 'BETBUFFALOS! CLIQUE AQUI E CADASTRE-SE!', href: 'https://betbuffalos.kr3w.gg/leleoz', icon: <Dices className="size-5" strokeWidth={2.5} /> },
+  { label: 'PINBET! CLIQUE AQUI E CADASTRE-SE!', href: 'https://pinbet.kr3w.gg/leleoz', icon: <Target className="size-5" strokeWidth={2.5} /> },
 ]
 
 export default function Page() {

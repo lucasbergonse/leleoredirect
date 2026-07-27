@@ -1,11 +1,11 @@
-import { Trophy, Dices, Target, ShieldCheck } from 'lucide-react'
+import { ShieldCheck } from 'lucide-react'
 import { HeroCard } from '@/components/hero-card'
 import { LinkButton } from '@/components/link-button'
 
 const links = [
-  { name: 'BETGORILLAS', cta: 'Clique aqui e cadastre-se!', href: 'https://betgorillas.kr3w.gg/leleoz', icon: <Trophy className="size-5" strokeWidth={2.5} /> },
-  { name: 'BETBUFFALOS', cta: 'Clique aqui e cadastre-se!', href: 'https://betbuffalos.kr3w.gg/leleoz', icon: <Dices className="size-5" strokeWidth={2.5} /> },
-  { name: 'PINBET', cta: 'Clique aqui e cadastre-se!', href: 'https://pinbet.kr3w.gg/leleoz', icon: <Target className="size-5" strokeWidth={2.5} /> },
+  { name: 'BETGORILLAS', cta: 'Clique aqui e cadastre-se!', href: 'https://betgorillas.kr3w.gg/leleoz', logo: '/betgorillas.png' },
+  { name: 'BETBUFFALOS', cta: 'Clique aqui e cadastre-se!', href: 'https://betbuffalos.kr3w.gg/leleoz', logo: '/betbuffalos.png' },
+  { name: 'PINBET', cta: 'Clique aqui e cadastre-se!', href: 'https://pinbet.kr3w.gg/leleoz', logo: '/pinbet.png' },
 ]
 
 export default function Page() {
@@ -34,7 +34,7 @@ export default function Page() {
 
           <nav className="mt-8 flex flex-col gap-3.5">
             {links.map((link) => (
-              <LinkButton key={link.name} href={link.href} name={link.name} cta={link.cta} icon={link.icon} />
+              <LinkButton key={link.name} href={link.href} name={link.name} cta={link.cta} logo={link.logo} />
             ))}
           </nav>
 

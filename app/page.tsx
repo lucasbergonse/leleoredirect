@@ -8,14 +8,14 @@ const links = [
   { name: 'PINBET', cta: 'Clique aqui e cadastre-se!', href: 'https://pinbet.kr3w.gg/leleoz', logo: '/pinbet.png' },
   {
     name: 'DISCORD',
-    cta: 'Entre na comunidade!',
+    cta: 'Entre em nossa comunidade e faça parte dos sorteios diários de bancas!',
     href: 'https://discord.gg/nS2q6uR5y9',
     logo: '/discord.svg',
     logoFit: 'contain' as const,
   },
   {
     name: 'WHATSAPP',
-    cta: 'Entre no canal oficial!',
+    cta: 'Entre no canal oficial e fique por dentro de todas as novidades.',
     href: 'https://whatsapp.com/channel/0029Vb6b1Mh002T5115pjX2W',
     logo: '/whatsapp.svg',
     logoFit: 'contain' as const,

@@ -14,20 +14,20 @@ export function LinkButton({ href, name, cta, logo }: LinkButtonProps) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="group relative flex w-full items-center gap-4 overflow-hidden rounded-2xl bg-gradient-to-b from-blue to-blue-dark px-4 py-3.5 shadow-[0_8px_20px_-8px_rgba(37,99,235,0.6)] ring-1 ring-inset ring-white/10 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_28px_-8px_rgba(37,99,235,0.8)] active:translate-y-0 active:shadow-[0_4px_12px_-6px_rgba(37,99,235,0.6)]"
+      className="group relative flex w-full items-center gap-4 overflow-hidden rounded-full bg-gradient-to-b from-blue to-blue-dark p-2 pr-5 shadow-[0_8px_20px_-8px_rgba(37,99,235,0.6)] ring-1 ring-inset ring-white/10 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_28px_-8px_rgba(37,99,235,0.8)] active:translate-y-0 active:shadow-[0_4px_12px_-6px_rgba(37,99,235,0.6)]"
     >
       {/* brilho ao passar o mouse */}
       <span
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 group-hover:translate-x-full"
       />
-      <span className="flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-inset ring-black/5">
+      <span className="flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white shadow-sm ring-1 ring-inset ring-black/5">
         <Image
           src={logo || "/placeholder.svg"}
           alt={`Logo ${name}`}
-          width={44}
-          height={44}
-          className="size-full object-cover"
+          width={56}
+          height={56}
+          className="size-full rounded-full object-cover"
         />
       </span>
       <span className="flex min-w-0 flex-1 flex-col text-left">

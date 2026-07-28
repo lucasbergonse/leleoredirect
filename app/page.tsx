@@ -4,7 +4,7 @@ import { LinkButton } from '@/components/link-button'
 
 const links = [
   { name: 'BETGORILLAS', cta: 'Clique aqui e cadastre-se!', href: 'https://betgorillas.kr3w.gg/leleoz', logo: '/betgorillas.png' },
-  { name: 'BETBUFFALOS', cta: 'Clique aqui e cadastre-se!', href: 'https://betbuffalos.kr3w.gg/leleoz', logo: '/betbuffalos.png' },
+  { name: 'BETBUFFALOS', cta: 'Clique aqui e cadastre-se!', href: 'https://betbuffalos.kr3w.gg/leleoz', logo: '/betbufallos.png' },
   { name: 'PINBET', cta: 'Clique aqui e cadastre-se!', href: 'https://pinbet.kr3w.gg/leleoz', logo: '/pinbet.png' },
 ]
 

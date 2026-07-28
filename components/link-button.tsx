@@ -21,7 +21,7 @@ export function LinkButton({ href, name, cta, logo }: LinkButtonProps) {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 group-hover:translate-x-full"
       />
-      <span className="flex size-20 shrink-0 items-center justify-center overflow-hidden rounded-full bg-background shadow-sm ring-1 ring-inset ring-white/10">
+      <span className="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-full bg-background shadow-sm ring-1 ring-inset ring-white/10">
         <Image
           src={logo || "/placeholder.svg"}
           alt={`Logo ${name}`}

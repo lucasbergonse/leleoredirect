@@ -6,6 +6,20 @@ const links = [
   { name: 'BETGORILLAS', cta: 'Clique aqui e cadastre-se!', href: 'https://betgorillas.kr3w.gg/leleoz', logo: '/betgorillas.png' },
   { name: 'BETBUFFALOS', cta: 'Clique aqui e cadastre-se!', href: 'https://betbuffalos.kr3w.gg/leleoz', logo: '/betbufallos.png' },
   { name: 'PINBET', cta: 'Clique aqui e cadastre-se!', href: 'https://pinbet.kr3w.gg/leleoz', logo: '/pinbet.png' },
+  {
+    name: 'DISCORD',
+    cta: 'Entre na comunidade!',
+    href: 'https://discord.gg/nS2q6uR5y9',
+    logo: '/discord.svg',
+    logoFit: 'contain' as const,
+  },
+  {
+    name: 'WHATSAPP',
+    cta: 'Entre no canal oficial!',
+    href: 'https://whatsapp.com/channel/0029Vb6b1Mh002T5115pjX2W',
+    logo: '/whatsapp.svg',
+    logoFit: 'contain' as const,
+  },
 ]
 
 export default function Page() {
@@ -34,7 +48,14 @@ export default function Page() {
         {/* Botões centralizados */}
         <nav className="mt-7 flex w-full flex-col gap-3.5" aria-label="Links de cadastro">
           {links.map((link) => (
-            <LinkButton key={link.name} href={link.href} name={link.name} cta={link.cta} logo={link.logo} />
+            <LinkButton
+              key={link.name}
+              href={link.href}
+              name={link.name}
+              cta={link.cta}
+              logo={link.logo}
+              logoFit={link.logoFit}
+            />
           ))}
         </nav>
 

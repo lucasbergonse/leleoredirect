@@ -6,9 +6,12 @@ interface LinkButtonProps {
   name: string
   cta: string
   logo: string
+  /** 'zoom' para PNGs com margem sobrando, 'contain' para marcas vetoriais sem margem */
+  logoFit?: 'zoom' | 'contain'
 }
 
-export function LinkButton({ href, name, cta, logo }: LinkButtonProps) {
+export function LinkButton({ href, name, cta, logo, logoFit = 'zoom' }: LinkButtonProps) {
+  const isContain = logoFit === 'contain'
   return (
     <a
       href={href}
@@ -21,13 +24,17 @@ export function LinkButton({ href, name, cta, logo }: LinkButtonProps) {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 group-hover:translate-x-full"
       />
-      <span className="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-full bg-background shadow-sm ring-1 ring-inset ring-white/10">
+      <span
+        className={`flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-full shadow-sm ring-1 ring-inset ring-white/10 ${
+          isContain ? 'bg-white p-3.5' : 'bg-background'
+        }`}
+      >
         <Image
           src={logo || "/placeholder.svg"}
           alt={`Logo ${name}`}
           width={240}
           height={240}
-          className="size-full scale-[2.2] object-cover"
+          className={isContain ? 'size-full object-contain' : 'size-full scale-[2.2] object-cover'}
         />
       </span>
       <span className="flex min-w-0 flex-1 flex-col text-left">

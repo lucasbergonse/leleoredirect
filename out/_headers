@@ -1,0 +1,23 @@
+# Headers de segurança aplicados pelo Cloudflare (Workers/Pages).
+# Este arquivo é copiado para `out/_headers` no build e lido automaticamente.
+
+/*
+  # Impede o navegador de "adivinhar" o tipo de arquivo (evita XSS via asset).
+  X-Content-Type-Options: nosniff
+  # Não vaza a URL completa da página ao clicar nos links externos.
+  Referrer-Policy: strict-origin-when-cross-origin
+  # Força HTTPS por 2 anos, impedindo interceptação da conexão.
+  Strict-Transport-Security: max-age=63072000
+  # Bloqueia que terceiros embutam a página em iframe para roubar os cliques
+  # dos links de cadastro (clickjacking).
+  X-Frame-Options: SAMEORIGIN
+  # Desliga recursos sensíveis do dispositivo, que esta página não utiliza.
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  # Política de conteúdo em modo report-only: registra violações no console
+  # sem risco de quebrar a página. Troque por Content-Security-Policy quando
+  # confirmar que não há avisos no console do navegador.
+  Content-Security-Policy-Report-Only: default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; font-src 'self' data:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
+
+# Assets com hash no nome podem ser cacheados para sempre.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,15 @@
+{
+  // Configuração do Cloudflare Workers servindo o site estático gerado em `out`.
+  // Deploy: npm run build && npx wrangler deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "leleo-links",
+  "compatibility_date": "2026-07-28",
+  "assets": {
+    "directory": "./out",
+    // Serve a página 404 do Next em rotas inexistentes.
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

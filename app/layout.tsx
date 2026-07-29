@@ -1,4 +1,3 @@
-import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Inter, Anton } from 'next/font/google'
 import './globals.css'
@@ -35,7 +34,6 @@ export default function RootLayout({
     <html lang="pt-BR" className={`dark ${inter.variable} ${anton.variable}`}>
       <body className="bg-background font-sans antialiased">
         {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
